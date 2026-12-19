@@ -1,0 +1,324 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zubair Hassan | Cybersecurity Portfolio</title>
+<meta name="description" content="Cybersecurity portfolio of Zubair Hassan, focused on Network Security, Linux and System Security.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: #e2e8f0;
+    line-height: 1.7;
+}
+
+header {
+    background: #111c30;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-left: 16px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+section {
+    padding: 65px 8%;
+}
+
+.hero {
+    min-height: 420px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.tag {
+    color: #38bdf8;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: clamp(36px, 7vw, 55px);
+    margin: 15px 0;
+    color: white;
+}
+
+h2 {
+    color: #38bdf8;
+    margin-bottom: 22px;
+    font-size: 28px;
+}
+
+.hero p, .description {
+    max-width: 720px;
+    color: #aab8cc;
+}
+
+.btn {
+    display: inline-block;
+    background: #0284c7;
+    color: white;
+    padding: 11px 22px;
+    margin-top: 24px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #0369a1;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #142137;
+    border: 1px solid #263851;
+    padding: 23px;
+    border-radius: 10px;
+}
+
+.card h3 {
+    color: #7dd3fc;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #aab8cc;
+    font-size: 14px;
+}
+
+.card a {
+    display: inline-block;
+    color: #38bdf8;
+    margin-top: 15px;
+    text-decoration: none;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    background: #142137;
+    border: 1px solid #263851;
+    padding: 9px 16px;
+    border-radius: 5px;
+    color: #7dd3fc;
+}
+
+ul {
+    padding-left: 22px;
+    color: #aab8cc;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #111c30;
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+@media(max-width: 600px) {
+    header {
+        padding: 18px 5%;
+    }
+    nav a {
+        margin: 0 8px 0 0;
+    }
+    section {
+        padding: 45px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Zubair Hassan</div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="tag">CYBERSECURITY PORTFOLIO</div>
+    <h1>Hi, I'm Zubair Hassan.</h1>
+    <h2>Cybersecurity & Network Security Enthusiast</h2>
+    <p>
+        I am a Software Engineering graduate interested in
+        Network Security, Linux & System Security, Security
+        Monitoring and Vulnerability Assessment.
+        I enjoy learning through practical projects and
+        hands-on technical experimentation.
+    </p>
+    <div>
+        <a class="btn" href="#projects">Explore My Projects</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p class="description">
+        I hold a Bachelor's degree in Software Engineering
+        from Government College University Faisalabad, Pakistan.
+        My professional experience includes IT operations,
+        networking, technical support and teaching.
+        <br><br>
+        My current learning and career direction is focused on
+        infrastructure and network security, Linux system
+        administration, security auditing and network monitoring.
+        I aim to develop practical skills through continuous
+        learning and hands-on projects.
+    </p>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Linux Security Audit Tool</h3>
+            <p>
+                A Bash-based security auditing tool that checks
+                Linux file permissions and identifies potential
+                security misconfigurations.
+            </p>
+            <a href="https://github.com/M-ZubairHassan/linux-security-audit" target="_blank">
+                View on GitHub →
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Network Health Monitor</h3>
+            <p>
+                A Python-based tool for monitoring local network
+                information, connectivity, ping latency and
+                common network ports.
+            </p>
+            <a href="https://github.com/M-ZubairHassan/network-health-monitor" target="_blank">
+                View on GitHub →
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Wireshark Traffic Analysis</h3>
+            <p>
+                A practical network traffic analysis project
+                covering DNS, TCP communication, HTTPS,
+                TLS handshakes and packet investigation.
+            </p>
+            <a href="https://github.com/M-ZubairHassan/wireshark_https_traffic_analysis" target="_blank">
+                View on GitHub →
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills & Tools</h2>
+    <div class="skills">
+        <span>Linux</span>
+        <span>Kali Linux</span>
+        <span>Ubuntu</span>
+        <span>Networking</span>
+        <span>Nmap</span>
+        <span>Wireshark</span>
+        <span>Bash Scripting</span>
+        <span>Python Basics</span>
+        <span>System Security</span>
+        <span>Security Auditing</span>
+        <span>Network Monitoring</span>
+        <span>TCP/IP</span>
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <div class="card">
+        <h3>BS (Hons) Software Engineering</h3>
+        <p>Government College University Faisalabad, Pakistan</p>
+        <p>CGPA: 3.36 / 4.00</p>
+        <p>2014 – 2018</p>
+    </div>
+</section>
+
+<section id="experience">
+    <h2>Professional Experience</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Assistant IT Manager – IT Operations & Networking</h3>
+            <p>Round One Solution | August 2025 – Present</p>
+            <p>IT infrastructure, network maintenance,
+            troubleshooting and technical support.</p>
+        </div>
+        <div class="card">
+            <h3>Teaching Experience</h3>
+            <p>Mathematics and Computer Science</p>
+            <p>Academic teaching and computer laboratory support.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Connect With Me</h2>
+    <p class="description">
+        I am interested in cybersecurity research,
+        academic opportunities and professional collaboration.
+    </p>
+    <a class="btn"
+       href="https://github.com/M-ZubairHassan"
+       target="_blank">GitHub Profile</a>
+</section>
+
+<footer>
+    <p>© 2026 Zubair Hassan | Cybersecurity Portfolio</p>
+</footer>
+
+</body>
+</html>
