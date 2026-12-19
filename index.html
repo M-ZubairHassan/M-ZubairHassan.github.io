@@ -4,10 +4,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Zubair Hassan | Cybersecurity Portfolio</title>
-<meta name="description" content="Cybersecurity portfolio of Zubair Hassan, focused on Network Security, Linux and System Security.">
+<meta name="description" content="Cybersecurity portfolio of Zubair Hassan, focused on Network Security, Linux Security and Infrastructure Monitoring.">
 
 <style>
+:root {
+    --bg: #080f1e;
+    --panel: #111d30;
+    --blue: #38bdf8;
+    --text: #e5edf8;
+    --muted: #9aabc1;
+    --border: #243750;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -17,114 +27,228 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #0b1120;
-    color: #e2e8f0;
+    background: var(--bg);
+    color: var(--text);
     line-height: 1.7;
 }
 
+a {
+    text-decoration: none;
+}
+
 header {
-    background: #111c30;
+    background: rgba(8,15,30,0.96);
+    border-bottom: 1px solid var(--border);
     padding: 18px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
 
 .logo {
-    color: #38bdf8;
-    font-size: 22px;
+    font-size: 21px;
     font-weight: bold;
-}
-
-nav a {
-    color: #cbd5e1;
-    text-decoration: none;
-    margin-left: 16px;
-    font-size: 14px;
-}
-
-nav a:hover {
-    color: #38bdf8;
-}
-
-section {
-    padding: 65px 8%;
-}
-
-.hero {
-    min-height: 420px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
-
-.tag {
-    color: #38bdf8;
-    font-weight: bold;
-    letter-spacing: 2px;
-}
-
-h1 {
-    font-size: clamp(36px, 7vw, 55px);
-    margin: 15px 0;
     color: white;
 }
 
-h2 {
-    color: #38bdf8;
-    margin-bottom: 22px;
-    font-size: 28px;
+.logo span {
+    color: var(--blue);
 }
 
-.hero p, .description {
-    max-width: 720px;
-    color: #aab8cc;
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 17px;
+}
+
+nav a {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: var(--blue);
+}
+
+.container {
+    width: 84%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.hero {
+    min-height: 540px;
+    display: flex;
+    align-items: center;
+    background:
+      radial-gradient(ellipse at 85% 30%, #123456 0%, transparent 48%),
+      var(--bg);
+    padding: 90px 0;
+}
+
+.eyebrow {
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 66px);
+    line-height: 1.15;
+    margin: 20px 0;
+    color: white;
+}
+
+.hero h1 span {
+    color: var(--blue);
+}
+
+.hero h2 {
+    font-size: 21px;
+    font-weight: normal;
+    color: #c2d4e9;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: var(--muted);
+    max-width: 680px;
+    font-size: 16px;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 30px;
 }
 
 .btn {
     display: inline-block;
-    background: #0284c7;
-    color: white;
-    padding: 11px 22px;
-    margin-top: 24px;
+    padding: 12px 22px;
     border-radius: 6px;
-    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.2s;
 }
 
-.btn:hover {
+.primary {
+    background: #0284c7;
+    color: white;
+}
+
+.primary:hover {
     background: #0369a1;
 }
 
-.card-container {
+.secondary {
+    border: 1px solid var(--blue);
+    color: var(--blue);
+}
+
+.secondary:hover {
+    background: #102b43;
+}
+
+section {
+    padding: 75px 0;
+    border-top: 1px solid rgba(36,55,80,0.5);
+}
+
+.section-label {
+    color: var(--blue);
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.section-title {
+    color: white;
+    font-size: 32px;
+    margin: 8px 0 28px;
+}
+
+.about-text {
+    max-width: 850px;
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.stats {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+    gap: 16px;
+    margin-top: 35px;
+}
+
+.stat {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 20px;
+}
+
+.stat strong {
+    display: block;
+    font-size: 23px;
+    color: var(--blue);
+}
+
+.stat small {
+    color: var(--muted);
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+    gap: 22px;
 }
 
 .card {
-    background: #142137;
-    border: 1px solid #263851;
-    padding: 23px;
+    background: var(--panel);
+    border: 1px solid var(--border);
     border-radius: 10px;
+    padding: 25px;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--blue);
+}
+
+.project-number {
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
 }
 
 .card h3 {
-    color: #7dd3fc;
-    margin-bottom: 10px;
+    color: white;
+    font-size: 19px;
+    margin: 12px 0;
 }
 
 .card p {
-    color: #aab8cc;
+    color: var(--muted);
     font-size: 14px;
 }
 
 .card a {
+    color: var(--blue);
     display: inline-block;
-    color: #38bdf8;
-    margin-top: 15px;
-    text-decoration: none;
+    margin-top: 18px;
+    font-size: 14px;
+    font-weight: bold;
 }
 
 .skills {
@@ -133,40 +257,112 @@ h2 {
     gap: 12px;
 }
 
-.skills span {
-    background: #142137;
-    border: 1px solid #263851;
+.skill {
+    background: #11243b;
+    border: 1px solid #29425f;
     padding: 9px 16px;
-    border-radius: 5px;
-    color: #7dd3fc;
-}
-
-ul {
-    padding-left: 22px;
-    color: #aab8cc;
-}
-
-li {
-    margin-bottom: 8px;
-}
-
-footer {
-    text-align: center;
-    padding: 25px;
-    background: #111c30;
-    color: #94a3b8;
+    border-radius: 6px;
+    color: #a8dfff;
     font-size: 14px;
 }
 
-@media(max-width: 600px) {
+.timeline {
+    border-left: 2px solid #1d638e;
+    padding-left: 25px;
+    margin-left: 8px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -32px;
+    top: 8px;
+    height: 12px;
+    width: 12px;
+    background: var(--blue);
+    border-radius: 50%;
+}
+
+.timeline-item h3 {
+    color: white;
+    font-size: 18px;
+}
+
+.timeline-item .date {
+    color: var(--blue);
+    font-size: 13px;
+    margin: 4px 0;
+}
+
+.timeline-item p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.contact-box {
+    background: linear-gradient(120deg,#10243b,#142f49);
+    border: 1px solid #294765;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.contact-box h3 {
+    font-size: 24px;
+    color: white;
+    margin-bottom: 12px;
+}
+
+.contact-box p {
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+footer {
+    border-top: 1px solid var(--border);
+    padding: 25px 8%;
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+@media(max-width:650px) {
     header {
-        padding: 18px 5%;
+        padding: 15px 5%;
     }
+
+    nav {
+        gap: 12px;
+    }
+
     nav a {
-        margin: 0 8px 0 0;
+        font-size: 12px;
     }
+
+    .container {
+        width: 90%;
+    }
+
+    .hero {
+        min-height: 470px;
+        padding: 65px 0;
+    }
+
     section {
-        padding: 45px 6%;
+        padding: 55px 0;
+    }
+
+    .section-title {
+        font-size: 27px;
+    }
+
+    .contact-box {
+        padding: 25px 18px;
     }
 }
 </style>
@@ -175,149 +371,253 @@ footer {
 <body>
 
 <header>
-    <div class="logo">Zubair Hassan</div>
+    <div class="logo">Zubair<span>.</span></div>
+
     <nav>
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
         <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
     </nav>
 </header>
 
-<section class="hero">
-    <div class="tag">CYBERSECURITY PORTFOLIO</div>
-    <h1>Hi, I'm Zubair Hassan.</h1>
-    <h2>Cybersecurity & Network Security Enthusiast</h2>
-    <p>
-        I am a Software Engineering graduate interested in
-        Network Security, Linux & System Security, Security
-        Monitoring and Vulnerability Assessment.
-        I enjoy learning through practical projects and
-        hands-on technical experimentation.
-    </p>
-    <div>
-        <a class="btn" href="#projects">Explore My Projects</a>
+<main>
+
+<div class="hero">
+    <div class="container">
+        <div class="eyebrow">Cybersecurity Portfolio</div>
+
+        <h1>Muhammad Zubair<br><span>Hassan</span></h1>
+
+        <h2>Network Security | Linux & System Security</h2>
+
+        <p>
+            Software Engineering graduate from Pakistan,
+            focused on network security, Linux system
+            security, infrastructure monitoring and
+            security auditing. Building practical
+            cybersecurity skills through hands-on projects
+            and continuous technical learning.
+        </p>
+
+        <div class="buttons">
+            <a class="btn primary" href="#projects">
+                Explore My Projects
+            </a>
+
+            <a class="btn secondary"
+               href="https://github.com/M-ZubairHassan"
+               target="_blank">
+                GitHub Profile
+            </a>
+        </div>
     </div>
-</section>
+</div>
 
 <section id="about">
-    <h2>About Me</h2>
-    <p class="description">
+<div class="container">
+    <div class="section-label">Introduction</div>
+    <h2 class="section-title">About Me</h2>
+
+    <p class="about-text">
         I hold a Bachelor's degree in Software Engineering
-        from Government College University Faisalabad, Pakistan.
-        My professional experience includes IT operations,
-        networking, technical support and teaching.
+        from Government College University Faisalabad,
+        Pakistan. My professional background includes
+        IT operations, networking, technical support
+        and academic teaching.
+
         <br><br>
-        My current learning and career direction is focused on
-        infrastructure and network security, Linux system
-        administration, security auditing and network monitoring.
-        I aim to develop practical skills through continuous
-        learning and hands-on projects.
+
+        My primary technical interests are Network Security
+        & Monitoring, Linux & System Security, Operating
+        System Security, Vulnerability Assessment and
+        Security Auditing.
+
+        <br><br>
+
+        I am developing my practical expertise through
+        Linux administration, network analysis and
+        hands-on security projects.
     </p>
+
+    <div class="stats">
+        <div class="stat">
+            <strong>3.36/4.00</strong>
+            <small>Academic CGPA</small>
+        </div>
+
+        <div class="stat">
+            <strong>BS</strong>
+            <small>Software Engineering</small>
+        </div>
+
+        <div class="stat">
+            <strong>3</strong>
+            <small>Featured Projects</small>
+        </div>
+    </div>
+</div>
 </section>
 
 <section id="projects">
-    <h2>My Projects</h2>
+<div class="container">
+    <div class="section-label">Practical Work</div>
+    <h2 class="section-title">Featured Projects</h2>
 
-    <div class="card-container">
+    <div class="projects">
 
         <div class="card">
+            <div class="project-number">PROJECT 01</div>
             <h3>Linux Security Audit Tool</h3>
             <p>
-                A Bash-based security auditing tool that checks
-                Linux file permissions and identifies potential
-                security misconfigurations.
+                A Bash-based security auditing tool designed
+                to examine Linux file permissions, identify
+                potentially insecure configurations and
+                provide security recommendations.
             </p>
-            <a href="https://github.com/M-ZubairHassan/linux-security-audit" target="_blank">
-                View on GitHub →
+            <a href="https://github.com/M-ZubairHassan/linux-security-audit"
+               target="_blank">
+                View Repository →
             </a>
         </div>
 
         <div class="card">
+            <div class="project-number">PROJECT 02</div>
             <h3>Network Health Monitor</h3>
             <p>
-                A Python-based tool for monitoring local network
-                information, connectivity, ping latency and
-                common network ports.
+                A Python-based monitoring application that
+                checks local network information, connectivity,
+                ping latency and common network ports.
             </p>
-            <a href="https://github.com/M-ZubairHassan/network-health-monitor" target="_blank">
-                View on GitHub →
+            <a href="https://github.com/M-ZubairHassan/network-health-monitor"
+               target="_blank">
+                View Repository →
             </a>
         </div>
 
         <div class="card">
+            <div class="project-number">PROJECT 03</div>
             <h3>Wireshark Traffic Analysis</h3>
             <p>
-                A practical network traffic analysis project
+                A practical investigation of network traffic
                 covering DNS, TCP communication, HTTPS,
-                TLS handshakes and packet investigation.
+                TLS handshakes and packet analysis.
             </p>
-            <a href="https://github.com/M-ZubairHassan/wireshark_https_traffic_analysis" target="_blank">
-                View on GitHub →
+            <a href="https://github.com/M-ZubairHassan/wireshark_https_traffic_analysis"
+               target="_blank">
+                View Repository →
             </a>
         </div>
 
     </div>
+</div>
 </section>
 
 <section id="skills">
-    <h2>Technical Skills & Tools</h2>
+<div class="container">
+    <div class="section-label">Technical Expertise</div>
+    <h2 class="section-title">Skills & Technologies</h2>
+
     <div class="skills">
-        <span>Linux</span>
-        <span>Kali Linux</span>
-        <span>Ubuntu</span>
-        <span>Networking</span>
-        <span>Nmap</span>
-        <span>Wireshark</span>
-        <span>Bash Scripting</span>
-        <span>Python Basics</span>
-        <span>System Security</span>
-        <span>Security Auditing</span>
-        <span>Network Monitoring</span>
-        <span>TCP/IP</span>
+        <span class="skill">Linux</span>
+        <span class="skill">Kali Linux</span>
+        <span class="skill">Ubuntu</span>
+        <span class="skill">Networking</span>
+        <span class="skill">TCP/IP</span>
+        <span class="skill">Nmap</span>
+        <span class="skill">Wireshark</span>
+        <span class="skill">Bash Scripting</span>
+        <span class="skill">Python Basics</span>
+        <span class="skill">System Security</span>
+        <span class="skill">Security Auditing</span>
+        <span class="skill">Network Monitoring</span>
     </div>
+</div>
 </section>
 
 <section id="education">
-    <h2>Education</h2>
+<div class="container">
+    <div class="section-label">Academic Background</div>
+    <h2 class="section-title">Education</h2>
+
     <div class="card">
         <h3>BS (Hons) Software Engineering</h3>
         <p>Government College University Faisalabad, Pakistan</p>
         <p>CGPA: 3.36 / 4.00</p>
         <p>2014 – 2018</p>
     </div>
+</div>
 </section>
 
 <section id="experience">
-    <h2>Professional Experience</h2>
-    <div class="card-container">
-        <div class="card">
+<div class="container">
+    <div class="section-label">Professional Background</div>
+    <h2 class="section-title">Experience</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
             <h3>Assistant IT Manager – IT Operations & Networking</h3>
-            <p>Round One Solution | August 2025 – Present</p>
-            <p>IT infrastructure, network maintenance,
-            troubleshooting and technical support.</p>
+            <div class="date">August 2025 – Present</div>
+            <p>
+                Round One Solution, Lahore
+                <br>
+                IT infrastructure maintenance, network
+                troubleshooting, system configuration,
+                monitoring and technical support.
+            </p>
         </div>
-        <div class="card">
-            <h3>Teaching Experience</h3>
-            <p>Mathematics and Computer Science</p>
-            <p>Academic teaching and computer laboratory support.</p>
+
+        <div class="timeline-item">
+            <h3>Mathematics Teacher</h3>
+            <div class="date">March 2022 – March 2024</div>
+            <p>
+                Unique Group
+                <br>
+                Academic teaching and student support.
+            </p>
         </div>
+
+        <div class="timeline-item">
+            <h3>Computer Teacher & Lab In-Charge</h3>
+            <div class="date">January 2020 – May 2023</div>
+            <p>
+                London Academic Plan
+                <br>
+                Computer education and laboratory support.
+            </p>
+        </div>
+
     </div>
+</div>
 </section>
 
 <section id="contact">
-    <h2>Connect With Me</h2>
-    <p class="description">
-        I am interested in cybersecurity research,
-        academic opportunities and professional collaboration.
-    </p>
-    <a class="btn"
-       href="https://github.com/M-ZubairHassan"
-       target="_blank">GitHub Profile</a>
+<div class="container">
+    <div class="contact-box">
+        <div class="section-label">Get In Touch</div>
+        <h3>Let's Connect</h3>
+        <p>
+            Interested in cybersecurity research,
+            academic opportunities and professional
+            collaboration.
+        </p>
+
+        <a class="btn primary"
+           href="https://github.com/M-ZubairHassan"
+           target="_blank">
+            Visit My GitHub Profile
+        </a>
+    </div>
+</div>
 </section>
 
+</main>
+
 <footer>
-    <p>© 2026 Zubair Hassan | Cybersecurity Portfolio</p>
+    © 2026 Muhammad Zubair Hassan.
+    All Rights Reserved.
 </footer>
 
 </body>
